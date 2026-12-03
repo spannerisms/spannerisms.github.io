@@ -4,4 +4,96 @@ title: "Kan's Dumb Pages"
 ---
 
 <h1>Home</h1>
-<p>This is the homepage of my dumb pages, where I plan to post about various coding and hacking finds.</p>
+
+<p>This is the homepage of my dumb pages, where I host various projects and blog posts.</p>
+
+<h2>Explications</h2>
+
+<p>I like looking at and analyzing machine code in extreme detail. I have a growing list of these <a href="explication">Explications</a>.</p>
+
+<h2>Disassemblies</h2>
+
+<p>I have a handful of disassemblies.</p>
+
+<table class="center nostripes">
+	<colgroup>
+		<col style="width: 23em;">
+		<col style="width: 10em;">
+		<col style="width: 23em;">
+	</colgroup>
+	<thead>
+		<tr>
+			<th>Game</th>
+			<th>GitHub link</th>
+			<th>Status</th>
+		</tr>
+	</thead>
+
+	<tbody>
+
+		{%- capture finished -%}
+			style="background: #D0FFD0;"
+		{%- endcapture -%}
+
+		{%- capture unfinished -%}
+			style="background: #E0E0E0; color: #565656;"
+		{%- endcapture -%}
+
+		<tr {{ finished }}>
+			<td><i>Zelda no Densetsu: Kamigami no Triforce</i></td>
+			<td><a href="https://github.com/spannerisms/jpdasm">jpdasm</a></td>
+			<td>Finished; fully annotated</td>
+		</td>
+
+		<tr {{ finished }}>
+			<td><i>The Legend of Zelda: A Link to the Past</i></td>
+			<td><a href="https://github.com/spannerisms/usdasm">usdasm</a></td>
+			<td>Finished; lightly annotated</td>
+		</td>
+
+		<tr {{ finished }}>
+			<td><i>Milon's Secret Castle</i></td>
+			<td><a href="https://github.com/spannerisms/milondasm">milondasm</a></td>
+			<td>Finished; annotated</td>
+		</td>
+
+		<tr {{ unfinished }}>
+			<td><i>Pocky &amp; Rocky 2</i></td>
+			<td><a href="https://github.com/spannerisms/pr2dasm">pr2dasm</a></td>
+			<td>Unfinished</td>
+		</td>
+
+		<tr {{ unfinished }}>
+			<td><i>Wario's Woods (SNES)</i></td>
+			<td><a href="https://github.com/spannerisms/wwdasm">wwdasm</a></td>
+			<td>Unfinished</td>
+		</td>
+
+		<tr {{ unfinished }}>
+			<td><i>Shin Megami Tensei</i></td>
+			<td><a href="https://github.com/spannerisms/smt1dasm">smt1dasm</a></td>
+			<td>Unfinished</td>
+		</td>
+
+	</tbody>
+</table>
+
+<h2>Tools</h2>
+
+<p>I make a lot of tools for myself and open source the ones that I think others will find useful.</p>
+
+<h3>Futaba</h3>
+
+<p>Futaba is my personal SNES assembler. It's fully documented <a href="https://spannerisms.github.io/futaba">here</a>. I wrote this after becoming frustrated with the annoying syntax, unnecessary verbosity, slow build times, and removal of useful features from the previous assembler I used. Futaba solves all these problems. The CLI is available crossplatform from the releases page. The core library is <a href="https://www.nuget.org/packages/Spannerisms.Futaba">available on NuGet</a> for any .NET project.</p>
+
+<h3>Sheeter</h3>
+
+<p>Sheeter is my high performance retro graphics conversion library that I wrote so I can stop copy-pasting code whenever I needed these. It's <a href="https://www.nuget.org/packages/Spannerisms.Sheeter">available on NuGet</a> for any .NET project.</p>
+
+<h3>BRRSuite</h3>
+
+<p>BRRSuite is my SNES BRR conversion tool that I wrote to optimize my personal workflow. The Windows-only GUI is available from <a href="https://github.com/spannerisms/BRRSuiteGUI/releases/latest">this release page</a>, and the core library is <a href="https://www.nuget.org/packages/BRRSuite">available on NuGet</a> for any .NET project.</p>
+
+<h3>ALTTP Practice Hack</h3>
+
+<p>The <a href="https://spannerisms.github.io/lttphack/">ALTTP Practice Hack</a> is a patch for the Japanese 1.0 version of Zelda 3 that inserts a wide swatch of custom tooling to manage game state, analyze memory, and measure player execution. I took over development of the practice hack in late 2019.</p>
