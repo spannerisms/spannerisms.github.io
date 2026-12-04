@@ -6,12 +6,10 @@ background: glitchybg
 ---
 
 <h1>Heart dupe</h1>
-<p>If you've ever been desperate for health, you might have used the hookshot or boomerang to grab a heart with the hopes of getting double what you bargained for. And if anyone's ever told you that this glitch does not work with rupees, etc, well&hellip; that's mostly true, but there's an extra item you <em>can</em> double up.</p>
+<p>If you've ever been desperate for health, you might have used the hookshot or boomerang to grab a heart with the hopes of getting double what you bargained for. It's well known that this occurs, but why doesn't it work for rupees, arrows, or keys?</p>
 
 <h2>Absorbables</h2>
-<p>Unsurprisingly, everything a sprite can drop is grouped together (at least categorically by MathOnNapkins) into a class called "absorbables". Rupees, arrows, bomb refills, magic decanters, and stolen shields all share the exact same routine. Big and small keys share the routine as well, but with a little extra logic beforehand. Fairies and hearts each have their own main routine, but share many subroutines with the rest of the absorbables. Believe it or not, apples are completely unrelated, and share none of the same logic. Apples can't be dropped by sprites, so my previous statement is still correct.</p>
-
-<p>Did you know you can't actually collect apples with the boomerang? I bet you thought you could.</p>
+<p>Unsurprisingly, everything a sprite can drop is grouped together (at least code-wise) into a class called "absorbables". Rupees, arrows, bomb refills, magic decanters, and stolen shields all share the exact same routine. Big and small keys share the routine, too, but with a little extra logic beforehand. Fairies and hearts each have their own main routine but share many subroutines with the rest of the absorbables. Believe it or not, apples are completely unrelated, and share none of the same logic. Apples can't be grabbed by the boomerang. They also aren't dropped by sprites, so my earlier statement holds.</p>
 
 <h2>Arnold</h2>
 <p>Before we look at the actual code, let's discuss a basic computer science topic: stack unwinding. To explain the stack as succinctly as possible: you can push and pull; the most recent item pushed will be the first thing pulled. The stack is used for calling subroutines so that the CPU knows where to return to when the routine is exited. The stack is the only reference it has to go by for this, so if the topmost item changes between the time the routine is called and the time it is exited, the CPU will return to a different location than where it started.</p>

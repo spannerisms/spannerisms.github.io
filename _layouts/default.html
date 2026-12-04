@@ -4,6 +4,9 @@
 		<title>{{ page.title }}</title>
 		<meta charset="utf-8">
 		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+		<link rel="canonical" href="{{ page.url | absolute_url }}">
+
 		<link rel="stylesheet" href="/assets/base.css">
 		<link rel="stylesheet" href="/assets/explication.css">
 
@@ -13,7 +16,7 @@
 				<link rel="stylesheet" href="/assets/{{ csheet | strip }}.css">
 			{%- endfor -%}
 		{%- endif -%}
-		
+
 		{%- if page.repocss -%}
 			{%- assign csslist = page.repocss | strip | split: "," -%}
 			{%- for csheet in csslist -%}
