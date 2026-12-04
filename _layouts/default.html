@@ -29,7 +29,7 @@
 		<meta property="og:title" content="{{ page.title }}" />
 		<meta property="og:type" content="website" />
 		<meta property="og:url" content="{{ site.url }}{{ page.url }}" />
-		<meta property="og:image" content="https://spannerisms.github.io/assets/bumpkin.png" />
+		<meta property="og:image" content="{{ page.ogimage | default: "https://spannerisms.github.io/assets/bumpkin.png" | absolute_url }}" />
 		<meta property="og:description" content="{{ page.ogdesc | default: "Just another one of kan's pages saying God-knows-what." }}">
 	</head>
 
